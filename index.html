@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayStation Heritage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="splash-screen">
+        <img src="images/logo.png" alt="PlayStation Logo" class="splash-logo">
+    </div>
+
+    <div id="app" class="hidden">
+        <header>
+            <div class="header-content">
+                <img src="images/logo.png" alt="PS Logo" class="nav-logo">
+                <h1>PLAYSTATION UNIVERSE</h1>
+            </div>
+        </header>
+
+        <div id="home-grid" class="container">
+            <div class="welcome-text">
+                <h2>Select a Console to Explore</h2>
+                <p>Discover the evolution of gaming through Sony's legendary consoles.</p>
+            </div>
+            <div class="grid" id="main-grid">
+                </div>
+        </div>
+
+        <div id="details-view" class="container hidden">
+            <button class="back-btn" onclick="showHome()">← Back to Gallery</button>
+            <div class="details-layout">
+                <div class="details-image">
+                    <img id="detail-img" src="" alt="Console">
+                </div>
+                <div class="details-info">
+                    <h2 id="detail-title"></h2>
+                    <div class="info-card">
+                        <h3>Overview</h3>
+                        <p id="detail-overview"></p>
+                    </div>
+                    <div class="specs-grid">
+                        <div class="spec-item">
+                            <strong>Release Date:</strong> <span id="spec-date"></span>
+                        </div>
+                        <div class="spec-item">
+                            <strong>Units Sold:</strong> <span id="spec-sales"></span>
+                        </div>
+                        <div class="spec-item">
+                            <strong>Key Games:</strong> <span id="spec-games"></span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <h3>Technical Specifications</h3>
+                        <p id="detail-tech"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
